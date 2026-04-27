@@ -1,15 +1,11 @@
-<div align="center">
 
-<!-- HEADER IMAGE: Option 1 - Machine Learning GIF -->
-<img src="./assets/Machine learning.gif" width="100%" alt="Header Machine Learning" />
+---
 
-# Shounak Shelke
+**Third Year Computer Engineering Undergraduate | Data Science and Machine Learning | Java Full Stack Developer**
 
-Third Year Computer Engineering Undergraduate | Data Science and Machine Learning | Java Full Stack Developer
+**I build systems that don’t just predict — they act, scale, and survive real-world constraints.**
 
-I build systems that don’t just predict — they act, scale, and survive real-world constraints.
-
-Most of my work sits at the intersection of:
+**Most of my work sits at the intersection of:**
 `Machine Learning` | `Real-time Systems` | `Retrieval-Augmented Intelligence (RAG)` | `Backend and APIs`
 
 </div>
@@ -80,7 +76,7 @@ Most ML projects stop at prediction.
   <a href="https://github.com/ShounakShelke" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://drive.google.com/file/d/1CdUEPAkL353QRRHdPFVghT-GwdCIi0Gt/view?usp=sharing" target="_blank">
+  <a href="https://drive.google.com/file/d/1N1jDYIZIoBwtC2x2ESt0s5RymVGSVa7F/view?usp=sharing" target="_blank">
     <img src="https://img.shields.io/badge/Resume-111111?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
   </a>
 </div>
