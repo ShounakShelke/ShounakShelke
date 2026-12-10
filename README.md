@@ -15,7 +15,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://shounakshelke.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shounakshelke)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shelkeshounak1@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-View-64748B?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1N1jDYIZIoBwtC2x2ESt0s5RymVGSVa7F/view?usp=sharing)
+[![Resume](https://img.shields.io/badge/Resume-View-64748B?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1kuEfqB0Nmg6s4EQ8WeedjD8NPVofHcDk/view?usp=sharing)
 
 </div>
 
