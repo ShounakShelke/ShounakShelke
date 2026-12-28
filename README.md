@@ -1,232 +1,128 @@
 <!-- ======================================================= -->
-<!--                  SHOUNAK SHELKE                        -->
+<!--                  SHOUNAK SHELKE (17S)                   -->
 <!-- ======================================================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:09090b,50:172554,100:0f172a&height=180&section=header&text=SHOUNAK%20SHELKE&fontSize=48&fontColor=ffffff&fontAlignY=45&desc=ML%20%2F%20LLM%20RESEARCH%20ENGINEER&descSize=17&descAlignY=68&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:7A0010,100:E80020&height=210&section=header&text=SHOUNAK%20SHELKE&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=%5B%20AI%2FML%20RESEARCH%20ENGINEER%20%5D&descSize=16&descAlignY=64&animation=fadeIn" width="100%" alt="Shounak Shelke Banner"/>
 
-### Engineering Intelligence. Building Beyond Prediction.
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Machine+Learning+%26+LLM+Engineering;Retrieval-Augmented+Generation+%7C+GraphRAG;Knowledge+Graphs+%26+Neuro-Symbolic+AI;Reinforcement+Learning+%26+Intelligent+Agents;From+Research+to+Real-World+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=850&color=E80020&center=true&vCenter=true&width=720&lines=LLMs+%C2%B7+Knowledge+Graphs+%C2%B7+Reinforcement+Learning;Hybrid+RAG+%26+GraphRAG+Systems;Deterministic+Evaluation+%26+Reproducible+AI;20%2B+Research+%26+Engineering+Repositories;From+Research+Theory+to+Production+Impact)](https://github.com/ShounakShelke)
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://shounakshelke.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shounakshelke)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shelkeshounak1@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-View-64748B?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1kuEfqB0Nmg6s4EQ8WeedjD8NPVofHcDk/view?usp=sharing)
-
-</div>
-
----
-
-## `01` — Technical Identity
-
-I'm **Shounak**, a Computer Engineering undergraduate at K J Somaiya College of Engineering, interested in the engineering and research behind intelligent systems.
-
-My primary focus lies in **Machine Learning, Large Language Models, Knowledge Graphs, and Reinforcement Learning**.
-
-I am particularly interested in how models interact with external knowledge, retrieve reliable information, reason over structured data, and make decisions under real-world constraints.
-
-I approach AI as a systems engineering problem:
-
-```text
-        DATA
-         |
-         v
-   PROCESSING & ETL
-         |
-         v
-  KNOWLEDGE REPRESENTATION
-         |
-         v
- RETRIEVAL & REASONING
-         |
-         v
-   MODEL / AGENT
-         |
-         v
-  EVALUATION & INFERENCE
-         |
-         v
-     DEPLOYMENT
-```
-
-**My philosophy:** A model is only one component of an intelligent system. The surrounding architecture determines how useful, reliable, and scalable it becomes.
-
----
-
-## `02` — Core Specializations
-
-<div align="center">
-
-| DOMAIN | TECHNICAL FOCUS |
-|:---:|:---|
-| **LLM Engineering** | LLM Integration · Model Adaptation · Quantization · Local Inference · LLMOps |
-| **RAG & GraphRAG** | Hybrid Retrieval · Semantic Search · Embeddings · Context Grounding |
-| **Knowledge Graphs** | Neo4j · Cypher · Graph Modelling · Entity Relationships · Graph Retrieval |
-| **Machine Learning** | Predictive Modelling · Feature Engineering · XGBoost · Model Evaluation |
-| **Deep Learning** | Neural Networks · CNNs · Transfer Learning · Computer Vision |
-| **Reinforcement Learning** | MDPs · Policy Evaluation · Reward Design · DQN · PPO · SARSA |
-| **Data Engineering** | Databricks · Delta Lake · PySpark · ETL · Data Processing |
-| **AI Engineering** | FastAPI · Model Serving · REST APIs · Backend Architecture |
-
-</div>
-
----
-
-## `03` — Technology Arsenal
-
-### AI / Machine Learning
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189A52?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
-### LLMs / Retrieval / Knowledge Systems
-
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-111111?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![GGUF](https://img.shields.io/badge/GGUF-64748B?style=for-the-badge)
-
-### Data Science / Engineering
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-
-### Backend / Software Engineering
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### Databases / Infrastructure
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
----
-
-## `04` — Research Interests
-
-Areas I enjoy exploring beyond conventional application development.
-
-| RESEARCH AREA | INTEREST |
-|---|---|
-| **LLM Reasoning & Evaluation** | Factuality, grounded generation, evaluation methodologies |
-| **Graph-Based Intelligence** | GraphRAG, knowledge representation, neuro-symbolic systems |
-| **Efficient LLM Systems** | Quantization, local inference, model adaptation, edge deployment |
-| **Information Retrieval** | Dense retrieval, hybrid search, embedding quality, reranking |
-| **Reinforcement Learning** | Sequential decision-making, policy optimization, simulation |
-| **Multimodal AI** | Document understanding, OCR, structured information extraction |
-| **Applied Machine Learning** | Generalization, model reliability, reproducible experimentation |
-
----
-
-## `05` — Engineering Principles
-
-```yaml
-engineering:
-  mindset: "Research-driven, engineering-oriented"
-
-  priorities:
-    - Evidence over assumptions
-    - Evaluation over intuition
-    - Reproducibility over one-time results
-    - Architecture over isolated models
-    - Deployment over notebook-only experimentation
-
-  system_design:
-    - Modular and maintainable components
-    - Scalable data and retrieval pipelines
-    - Reliable API integrations
-    - Efficient model inference
-    - Observable and testable workflows
-
-  objective: >
-    Build intelligent systems that are grounded,
-    measurable, efficient, and useful beyond experimentation.
-```
-
----
-
-## `06` — Currently Exploring
-
-- **Advanced RAG:** Hybrid retrieval, GraphRAG, reranking and retrieval evaluation.
-- **LLM Systems:** Local model serving, quantization, LLMOps and efficient inference.
-- **Knowledge Representation:** Graph-based reasoning and structured intelligence.
-- **Reinforcement Learning:** Policy optimization and complex decision environments.
-- **Applied Research:** Experimental design, benchmarking and reproducibility.
-
----
-
-## `07` — Beyond the Code
-
-I enjoy exploring the intersection of computer science, mathematics, and real-world engineering.
-
-A few areas that particularly interest me:
-
-- **Motorsport & Decision Intelligence:** Strategy optimization, simulation and telemetry-driven decisions.
-- **Scientific Research:** Turning research questions into reproducible computational experiments.
-- **Systems Thinking:** Understanding how individual components combine into larger intelligent architectures.
-- **Continuous Learning:** Exploring emerging AI research and translating useful ideas into working systems.
-
----
-
-## `08` — Let's Connect
-
-Interested in collaborating on:
-
-**Machine Learning · LLM Engineering · Applied AI Research · Knowledge Graphs · Intelligent Systems**
-
-Whether it's research, engineering, or an interesting technical problem, feel free to reach out.
-
-<div align="center">
-
 <a href="https://shounakshelke.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PORTFOLIO-E80020?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
-<a href="https://linkedin.com/in/shounakshelke">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://drive.google.com/file/d/1kuEfqB0Nmg6s4EQ8WeedjD8NPVofHcDk/view?usp=drivesdk">
+  <img src="https://img.shields.io/badge/RESUME-000000?style=for-the-badge&logo=googledrive&logoColor=FFF200" alt="Resume"/>
+</a>
+<a href="https://www.linkedin.com/in/shounakshelke/">
+  <img src="https://img.shields.io/badge/LINKEDIN-7A0010?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="mailto:shelkeshounak1@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/ShounakShelke">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=E80020" alt="Email"/>
 </a>
 
 <br/><br/>
 
-**BUILD · EXPERIMENT · EVALUATE · ENGINEER**
+<img src="https://komarev.com/ghpvc/?username=ShounakShelke&label=PROFILE+VIEWS&color=E80020&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/badge/PROJECTS-20%2B-000000?style=for-the-badge&logo=github&logoColor=FFF200" alt="20+ Projects"/>
+<img src="https://img.shields.io/badge/BASE-MUMBAI%2C%20IN-7A0010?style=for-the-badge" alt="Location"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:172554,100:0f172a&height=110&section=footer"/>
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/fire.png" width="100%" alt=""/>
+
+## `01` — About
+
+Final-year **B.Tech Computer Engineering** student at **K J Somaiya College of Engineering, Mumbai** (2023–2027), building practical AI systems across **Large Language Models**, **Knowledge Graphs**, **Reinforcement Learning**, and **Computer Vision**.
+
+```text
+  DATA & INGESTION ──► PROCESSING & ETL ──► KNOWLEDGE GRAPH / VECTOR INDEX
+                                                        │
+                                                        ▼
+  DEPLOYMENT ◄── EVALUATION & BENCHMARKS ◄── MODEL / AGENT / RL POLICY
+```
+
+- **Engineering Style:** Structured, evaluation-driven engineering — deterministic seeds, reproducible pipelines, clear benchmarks, and maintainable system architecture.
+- **Languages:** `English (IELTS Band 8)` · `Hindi (Proficient)` · `Marathi (Native)` · `German (B1)`
+
+---
+
+## `02` — Selected Projects
+
+> Full interactive showcase & demos → **[shounakshelke.vercel.app](https://shounakshelke.vercel.app/)** · **[GitHub Pages](https://shounakshelke.github.io/Project-NLS-1/)**
+
+<div align="center">
+
+| Repository | Focus | Links |
+|:---|:---|:---:|
+| **`Project-McLM`** | Zero-backend personal research workspace, academic writing studio (`LM-Studio`), library & experiment journal | [Code](https://github.com/ShounakShelke/Project-McLM) · [Live](https://shounakshelke.github.io/Project-McLM/) |
+| **`Project-JV1-GP-Stratz`** | Deterministic 30-lap motorsport strategy RL environment with 5 specialized agents & OpenEnv runtime | [Code](https://github.com/ShounakShelke/Project-JV1-GP-Stratz) · [Live](https://huggingface.co/spaces/shounak17/GP-Stratz) |
+| **`Project-2H4E-Endurance-Dashboard`** | Endurance racing command dashboard for live timing, commentary intelligence & circuit reporting | [Code](https://github.com/ShounakShelke/Project-2H4E-Endurance-Dashboard) |
+| **`Project-PitWall-Blackbox-Investigator`** | Flight data (`FDR/CVR`) analysis and retrieval-grounded aviation incident investigator | [Code](https://github.com/ShounakShelke/Project-PitWall-Blackbox-Investigator) · [Live](https://aero-investigator.vercel.app/) |
+| **`Project-Helo-Hallucination-Aware-Agent`** | Grounded LLM response evaluation & ungrounded-claim mitigation workflows | [Code](https://github.com/ShounakShelke/Project-Helo-Hallucination-Aware-Agent) |
+| **`Project-WRT-3-Smart-Cart-Operations`** | Self-checkout cart scanner & custom retail product recognition engine | [Code](https://github.com/ShounakShelke/Project-WRT-3-Smart-Cart-Operations) |
+| **`Project-RedAnt93`** | Installable PWA desk display for exam strategy, active recall, timed mocks & daily reflection | [Code](https://github.com/ShounakShelke/Project-RedAnt93) |
+| **`Project-Yellow-Sector-Solaris-Exoplanet-Detection`** | 10-stage exoplanet detection pipeline (`SimCLR + ResNet`), BATMAN MCMC & interactive UMAP | [Code](https://github.com/ShounakShelke/Project-Yellow-Sector-Solaris-Exoplanet-Detection) · [Live](https://project-yellow-sector-solaris.vercel.app) |
+| **`Project-McCaren-MedMatrix-Application`** | Healthcare claims processing, medical OCR, fraud detection & compliance platform | [Code](https://github.com/ShounakShelke/Project-McCaren-MedMatrix-Application) |
+| **`Project-AF-Etio-AI`** | Full-stack bias detection and fairness correction platform (`React/Vite` + `FastAPI`) | [Code](https://github.com/ShounakShelke/Project-AF-Etio-AI) |
+| **`Academic-Research-Agent-Trial`** | Verification-centered research platform with claim-to-citation grounding & 34-test audit suite | [Code](https://github.com/ShounakShelke/Academic-Research-Agent-Trial) |
+| **`Project-MedLM1`** | Clinical decision-support prototype combining Neo4j KG (`593` nodes, `6,611` edges), Qdrant RAG & `506 MB` GGUF inference | [Code](https://github.com/ShounakShelke/Project-MedLM1) |
+
+</div>
+
+---
+
+## `03` — Core Focus & Stack
+
+<div align="center">
+
+[![Tech Stack](https://skillicons.dev/icons?i=python,java,c,r,ts,js,react,fastapi,flask,spring,pytorch,tensorflow,postgres,mysql,mongodb,sqlite,docker,git&theme=dark&perline=9)](https://github.com/ShounakShelke)
+
+</div>
+
+<br/>
+
+| Domain | Tools & Concepts |
+|:---|:---|
+| **Languages** | `Python` · `Java` · `C` · `SQL` · `R` · `HTML` · `CSS` · `JavaScript` · `TypeScript` |
+| **AI / ML & Deep Learning** | `PyTorch` · `TensorFlow` · `Scikit-learn` · `XGBoost` · `YOLOv8` · `CNNs` · `Transfer Learning` · `Computer Vision` · `Time Series (ARMA/ARIMA)` |
+| **LLMs, RAG & Knowledge Graphs** | `LLMs` · `LLMOps` · `RAG` · `GraphRAG` · `Neo4j` · `Cypher` · `NetworkX` · `Qdrant` · `FAISS` · `Sentence Transformers` · `Multimodal OCR` · `GGUF` · `Ollama` |
+| **Reinforcement Learning** | `MDPs` · `SARSA` · `Expected SARSA` · `Monte Carlo Control` · `DQN` · `PPO` · `Gym` · `OpenEnv` · `Reward Design` |
+| **Data & Backend** | `Databricks` · `Delta Lake` · `PySpark` · `MLflow` · `FastAPI` · `Flask` · `Spring Boot` · `REST APIs` · `Docker` · `PostgreSQL` · `MySQL` · `MongoDB` · `SQLite` · `Cassandra` |
+
+---
+
+## `04` — GitHub Telemetry
+
+<div align="center">
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=ShounakShelke&hide_border=true&background=09090B&ring=E80020&fire=FFF200&currStreakLabel=E80020&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A1A6B0" alt="GitHub Streak"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShounakShelke&bg_color=09090b&color=FFFFFF&line=E80020&point=FFF200&area=true&area_color=7A0010&hide_border=true&custom_title=Contribution%20Activity" width="95%" alt="Contribution Graph"/>
+
+</div>
+
+---
+
+## `05` — Connect
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-shounakshelke.vercel.app-E80020?style=for-the-badge&logo=vercel&logoColor=white)](https://shounakshelke.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fshounakshelke-7A0010?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shounakshelke/)
+[![GitHub](https://img.shields.io/badge/GitHub-%40ShounakShelke-000000?style=for-the-badge&logo=github&logoColor=FFF200)](https://github.com/ShounakShelke)
+[![Email](https://img.shields.io/badge/Email-shelkeshounak1%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=E80020)](mailto:shelkeshounak1@gmail.com)
+
+<br/><br/>
+
+`BUILD · EXPERIMENT · EVALUATE · ENGINEER`
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E80020,55:7A0010,100:000000&height=120&section=footer&animation=twinkling" width="100%" alt="Footer"/>
 
 </div>
